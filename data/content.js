@@ -124,7 +124,7 @@ researchInterests: [
 
         {
           date: "May",
-          text: "Selected for the IJCNN 2026 Doctoral Consortium} by the International Neural Network Society (INNS), with an INNS Travel Grant.",
+          text: "Selected for the IJCNN 2026 Doctoral Consortium by the International Neural Network Society (INNS), with an INNS Travel Grant.",
           highlights: ["Travel Grant"]
         },
         {
