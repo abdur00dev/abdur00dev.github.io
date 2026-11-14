@@ -170,7 +170,7 @@ researchInterests: [
       contribution: "First author",
       image: "assets/img/corervfl_noise_avg.png",
       links: [
-        { label: "Paper", url: "https://arxiv.org/abs/2608.29763" },
+        { label: "Paper", url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OBP2g7wAAAAJ&sortby=pubdate&citation_for_view=OBP2g7wAAAAJ:Y0pCki6q_DkC" },
         { label: "Code", url: "https://github.com/abdur00dev/CoreRVFL" }
       ]
     },
