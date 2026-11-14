@@ -155,7 +155,7 @@ researchInterests: [
       image: "assets/img/ecabls_arc.png",
       note:"Oral presentation",
       links: [
-        { label: "Paper", url: "https://arxiv.org/abs/2608.29763" },
+        { label: "Paper", url: "https://ieeexplore.ieee.org/abstract/document/11728743" },
         { label: "Code", url: "https://github.com/AnonymousAuthor0011/ECA-BLS" }
       ]
     },
