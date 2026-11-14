@@ -231,14 +231,14 @@ researchInterests: [
           contribution:"First author",
           // image: "assets/img/Uni-NTFM-main.png?v=20260528-13",
           // links: [{ label: "Paper", url: "https://arxiv.org/pdf/2509.24222" }]
-          links:[{label:"Paper",url:"https://arxiv.org/abs/2608.16965"},
+          links:[{label:"Paper",url:"https://ieeexplore.ieee.org/abstract/document/11729304"},
             {label:"Code",url:"https://github.com/AnonymousAuthor0011/RoBell-RVFL"}],
         },
         {
           title: "Robust Dual-Model Collaborative Random Vector Functional Link Network",
           authors: "Abdul Quadir, Abdur Rahaman, Mushir Akhtar, M. Tanveer",
           venue: "IEEE WCCI 2026",
-          links:[{label:"Paper",url:"https://arxiv.org/abs/2608.13628"},
+          links:[{label:"Paper",url:"https://ieeexplore.ieee.org/abstract/document/11729409"},
             {label:"Code",url:"https://github.com/mtanveer1/KRPRVFL"}],
         },
         {
@@ -246,7 +246,7 @@ researchInterests: [
           authors: "Abdul Quadir, Abdur Rahaman, P. N. Suganthan, M. Tanveer",
           venue: "IEEE WCCI 2026",
           // links: [{ label: "Paper", url: "https://arxiv.org/pdf/2601.09191" }]
-          links:[{label:"Paper",url:"https://arxiv.org/abs/2609.29670"},
+          links:[{label:"Paper",url:"https://ieeexplore.ieee.org/abstract/document/11728992"},
             {label:"Code",url:"https://github.com/mtanveer1/GBFRVFL"}],
 
         },
@@ -257,7 +257,7 @@ researchInterests: [
           authors: "Mushir Akhtar, A. Varshney, Abdul Quadir, Abdur Rahaman, M. Tanveer, Mohd. Arshad",
           venue: "IEEE WCCI 2026",
           // links: [{ label: "Paper", url: "https://arxiv.org/pdf/2601.09191" }]
-          links:[{label:"Paper",url:"https://arxiv.org/abs/2608.29983"},
+          links:[{label:"Paper",url:"https://ieeexplore.ieee.org/abstract/document/11729847"},
             {label:"Code",url:"https://github.com/Anonymous-X123/Wave-BLS"}],
 
 
